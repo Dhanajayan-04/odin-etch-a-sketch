@@ -50,5 +50,5 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    createGrid(); // Initialize with default grid
+    createGrid(); // Initialize with the default grid
 });
